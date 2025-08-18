@@ -41,6 +41,6 @@ public class Solution {
     public static void main(String[] args) throws IOException {
 
         String  m = Result.timeConversion("07:05:45PM");
-        System.out.println(m);
+        System.out.println("Time"+m);
     }
 }
